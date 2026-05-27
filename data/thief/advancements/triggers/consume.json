@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "consume_thief": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:stick",
+          "components": {
+            "minecraft:custom_data": "{thief_item:1b}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "thief:trigger"
+  }
+}
